@@ -1,0 +1,5 @@
+.env
+aromi-project/.env
+venv/
+__pycache__/
+*.pyc
